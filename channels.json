@@ -1,0 +1,33 @@
+{
+  "channels": [
+    {
+      "key": "lampbook",
+      "name": "LampBook — قناة الفضاء",
+      "url": "https://www.youtube.com/@LampBookOfficial",
+      "channel_id": "UCy_z3vKMnY2cr0rd94JVSKw",
+      "handle": "LampBookOfficial"
+    },
+    {
+      "key": "kids",
+      "name": "لامبو الصغير",
+      "url": "https://www.youtube.com/@OmegaKidsWorld",
+      "channel_id": "UCSO1zPJ8b7trqsdvYoeXP7Q",
+      "handle": "OmegaKidsWorld"
+    },
+    {
+      "key": "made",
+      "name": "خط الإنتاج",
+      "url": "https://www.youtube.com/@KhatAlIntag",
+      "channel_id": "UCbvjlTnuDkEUvtJr5QkCNrg",
+      "handle": "KhatAlIntag"
+    },
+    {
+      "key": "apps",
+      "name": "LampBook Apps",
+      "url": "https://www.youtube.com/@LampBookApps",
+      "channel_id": "UCfN6qEN3szOLFClMD6U1PTA",
+      "handle": "LampBookApps",
+      "note": "القناة لسه من غير فيديوهات"
+    }
+  ]
+}

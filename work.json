@@ -1,0 +1,68 @@
+{
+ "_note": "كل سطر هنا مكتوب بالإيد من اللي اتأكدنا منه. التواريخ اللي بتيجي من auto_channel / auto_app بتتحدث لوحدها من المصادر العامة.",
+ "items": [
+  {
+   "title": "قناة LampBook — الفضاء",
+   "line": "فيديو جديد كل يوم ٣ العصر و ٩ بالليل. دلوقتى شغال على فيلم «الأرض بالليل» بلقطات حقيقية.",
+   "url": "https://www.youtube.com/@LampBookOfficial",
+   "source": "يوتيوب",
+   "auto_channel": "lampbook"
+  },
+  {
+   "title": "قناة لامبو الصغير",
+   "line": "أغاني وحكايات جديدة للأطفال، وآخر حاجة نزلت النهاردة.",
+   "url": "https://www.youtube.com/@OmegaKidsWorld",
+   "source": "يوتيوب",
+   "auto_channel": "kids"
+  },
+  {
+   "title": "قناة خط الإنتاج",
+   "line": "فيلم جديد كل يومين. «الزجاجة» مجدول ٢٢ ديسمبر ٦م، والحديد ٣٠ ديسمبر.",
+   "url": "https://www.youtube.com/@KhatAlIntag",
+   "source": "يوتيوب",
+   "auto_channel": "made"
+  },
+  {
+   "title": "قناة LampBook Apps",
+   "line": "القناة جاهزة، وأول فيديو دعائي لسه بيتعمل.",
+   "url": "https://www.youtube.com/@LampBookApps",
+   "source": "يوتيوب",
+   "auto_channel": "apps"
+  },
+  {
+   "title": "تطبيقات فكة · حدوتة · مخرج",
+   "line": "التلاتة مرفوعين على Uptodown للمراجعة، وفكة نزلت نسخة جديدة النهاردة.",
+   "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/",
+   "source": "صفحة التطبيقات",
+   "auto_apps": true
+  },
+  {
+   "title": "Lampo Note — الكراسة",
+   "line": "أحدث نسخة للتحميل، ونسخة في مراجعة APKPure.",
+   "url": "https://omegalampo.itch.io/lampo-note",
+   "source": "صفحة التطبيق",
+   "updated_at": "2026-12-20T07:09:23Z"
+  },
+  {
+   "title": "Egypt Guide — مرشد مصر",
+   "line": "التطبيق للتحميل، والشغل ماشى على صفحات المرشدين.",
+   "url": "https://omegalampo7-ops.github.io/egypt-guide/",
+   "source": "صفحة التطبيق",
+   "updated_at": "2026-12-15T08:26:44Z"
+  },
+  {
+   "title": "تطبيق LampBook — محاكي الفضاء",
+   "line": "للتحميل، وشغال على خريطة الكون والأجسام الناقصة.",
+   "url": "https://omegalampo.itch.io/lampbook",
+   "source": "صفحة التطبيق",
+   "updated_at": "2026-12-14T14:48:49Z"
+  },
+  {
+   "title": "الفلوس والدخل",
+   "line": "آخر رقم معروف: صفر دخل (١٩ ديسمبر). شغال على منتج وطرق دخل جديدة، ومقال الكسوف على البلوج بروابط أمازون.",
+   "url": "",
+   "source": "متابعة بالإيد",
+   "updated_at": "2026-12-20T13:24:00+02:00"
+  }
+ ]
+}

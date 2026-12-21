@@ -1,0 +1,362 @@
+{
+ "built_at": "2026-12-21T14:10:38Z",
+ "work": {
+  "checked_at": "2026-12-21T14:10:38Z",
+  "items": [
+   {
+    "title": "قناة LampBook — الفضاء",
+    "line": "فيديو جديد كل يوم ٣ العصر و ٩ بالليل. دلوقتى شغال على فيلم «الأرض بالليل» بلقطات حقيقية.",
+    "url": "https://www.youtube.com/@LampBookOfficial",
+    "source": "يوتيوب",
+    "updated_at": "2026-12-21T13:00:14+00:00"
+   },
+   {
+    "title": "قناة لامبو الصغير",
+    "line": "أغاني وحكايات جديدة للأطفال، وآخر حاجة نزلت النهاردة.",
+    "url": "https://www.youtube.com/@OmegaKidsWorld",
+    "source": "يوتيوب",
+    "updated_at": "2026-12-21T11:31:17+00:00"
+   },
+   {
+    "title": "قناة خط الإنتاج",
+    "line": "فيلم جديد كل يومين. «الزجاجة» مجدول ٢٢ ديسمبر ٦م، والحديد ٣٠ ديسمبر.",
+    "url": "https://www.youtube.com/@KhatAlIntag",
+    "source": "يوتيوب",
+    "updated_at": "2026-12-21T13:00:26+00:00"
+   },
+   {
+    "title": "قناة LampBook Apps",
+    "line": "القناة جاهزة، وأول فيديو دعائي لسه بيتعمل.",
+    "url": "https://www.youtube.com/@LampBookApps",
+    "source": "يوتيوب",
+    "updated_at": null
+   },
+   {
+    "title": "تطبيقات فكة · حدوتة · مخرج",
+    "line": "التلاتة مرفوعين على Uptodown للمراجعة، وفكة نزلت نسخة جديدة النهاردة.",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/",
+    "source": "صفحة التطبيقات",
+    "updated_at": "2026-12-21"
+   },
+   {
+    "title": "Lampo Note — الكراسة",
+    "line": "أحدث نسخة للتحميل، ونسخة في مراجعة APKPure.",
+    "url": "https://omegalampo.itch.io/lampo-note",
+    "source": "صفحة التطبيق",
+    "updated_at": "2026-12-20T07:09:23Z"
+   },
+   {
+    "title": "Egypt Guide — مرشد مصر",
+    "line": "التطبيق للتحميل، والشغل ماشى على صفحات المرشدين.",
+    "url": "https://omegalampo7-ops.github.io/egypt-guide/",
+    "source": "صفحة التطبيق",
+    "updated_at": "2026-12-15T08:26:44Z"
+   },
+   {
+    "title": "تطبيق LampBook — محاكي الفضاء",
+    "line": "للتحميل، وشغال على خريطة الكون والأجسام الناقصة.",
+    "url": "https://omegalampo.itch.io/lampbook",
+    "source": "صفحة التطبيق",
+    "updated_at": "2026-12-14T14:48:49Z"
+   },
+   {
+    "title": "الفلوس والدخل",
+    "line": "آخر رقم معروف: صفر دخل (١٩ ديسمبر). شغال على منتج وطرق دخل جديدة، ومقال الكسوف على البلوج بروابط أمازون.",
+    "url": "",
+    "source": "متابعة بالإيد",
+    "updated_at": "2026-12-20T13:24:00+02:00"
+   }
+  ]
+ },
+ "videos": {
+  "checked_at": "2026-12-21T14:10:38Z",
+  "channels": [
+   {
+    "key": "lampbook",
+    "name": "LampBook — قناة الفضاء",
+    "url": "https://www.youtube.com/@LampBookOfficial",
+    "videos": [
+     {
+      "id": "VT4Ps1Uu0ys",
+      "title": "شهب الربعيات ٢٠٢٧: ذروتها ساعات قليلة فى ليلة ٣–٤ يناير",
+      "at": "2026-12-21T13:00:14+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=VT4Ps1Uu0ys"
+     },
+     {
+      "id": "r63A-NaGoVY",
+      "title": "أبوفيس ١٣ أبريل ٢٠٢٩: ماذا تفعل جاذبية الأرض بكويكب يمر بجوارها؟",
+      "at": "2026-12-20T18:44:37+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=r63A-NaGoVY"
+     },
+     {
+      "id": "uNhrmdDRWJU",
+      "title": "إيه النهر اللى بيجرى جوه المحيط ومياهه أكتر من كل أنهار العالم؟",
+      "at": "2026-12-20T17:21:47+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=uNhrmdDRWJU"
+     },
+     {
+      "id": "ZcoW5MWqKBk",
+      "title": "ماذا يوجد تحت أعمق نقطة في المحيط؟",
+      "at": "2026-12-20T00:03:45+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=ZcoW5MWqKBk"
+     },
+     {
+      "id": "nBcFVjwjWqA",
+      "title": "أقوى صاروخ في التاريخ — و٢٥ يومًا حول القمر",
+      "at": "2026-12-19T21:12:24+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=nBcFVjwjWqA"
+     },
+     {
+      "id": "mH0aWUy7NpU",
+      "title": "كسوف ٢ أغسطس ٢٠٢٧ الكلي — مصر والأقصر في قلب الشريط، وكل المواعيد بالأرقام",
+      "at": "2026-12-19T18:00:23+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=mH0aWUy7NpU"
+     },
+     {
+      "id": "8-sn81mYav4",
+      "title": "٢ من ٧ · حلقات زحل: عرضها ٢٧٤ ألف كيلومتر… فكم سمكها؟",
+      "at": "2026-12-19T13:00:30+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=8-sn81mYav4"
+     },
+     {
+      "id": "vi6raQOk6oM",
+      "title": "١ من ٧ · إنسيلادوس: قمر يقذف ماءً أسرع من الصوت",
+      "at": "2026-12-18T19:00:37+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=vi6raQOk6oM"
+     }
+    ],
+    "note": "",
+    "stale": false
+   },
+   {
+    "key": "kids",
+    "name": "لامبو الصغير",
+    "url": "https://www.youtube.com/@OmegaKidsWorld",
+    "videos": [
+     {
+      "id": "syN8GldhvTk",
+      "title": "أَغَانِي لَامْبُو الصَّغِير | خَمْسُ أَغَانٍ تَعْلِيمِيَّةٍ لِلْأَطْفَالِ (٥:٥٤)",
+      "at": "2026-12-21T11:31:17+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=syN8GldhvTk"
+     }
+    ],
+    "note": "",
+    "stale": false
+   },
+   {
+    "key": "made",
+    "name": "خط الإنتاج",
+    "url": "https://www.youtube.com/@KhatAlIntag",
+    "videos": [
+     {
+      "id": "zTNsEqMrSmQ",
+      "title": "كيف يُصنَع درع حرارى بحجم ملعب تنس يطوى جوه صاروخ؟",
+      "at": "2026-12-21T13:00:26+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=zTNsEqMrSmQ"
+     },
+     {
+      "id": "mey8mITt26Y",
+      "title": "كيف تُصنع علب الألومنيوم؟",
+      "at": "2026-12-21T07:26:14+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=mey8mITt26Y"
+     },
+     {
+      "id": "3jTR1Syzdl8",
+      "title": "من الفرن إلى القالب: كيف يُصبّ المعدن المنصهر",
+      "at": "2026-12-20T20:00:33+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=3jTR1Syzdl8"
+     },
+     {
+      "id": "G9sJ1UhvdyU",
+      "title": "كيف يُلحَم خزان صاروخ SLS من غير ما ينصهر المعدن؟",
+      "at": "2026-12-20T19:00:16+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=G9sJ1UhvdyU"
+     },
+     {
+      "id": "kmfamhc0OcE",
+      "title": "أكبر درع حراري في العالم — كبسولة أوريون ترجع من القمر بـ٤٠ ألف كم/س",
+      "at": "2026-12-20T13:00:14+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=kmfamhc0OcE"
+     },
+     {
+      "id": "AxTzqRNmyss",
+      "title": "كيف يُصنَع محرّك صاروخ يشتغل ٨ دقائق ويوزن ٣٫٥ طن؟",
+      "at": "2026-12-20T00:11:34+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=AxTzqRNmyss"
+     },
+     {
+      "id": "-raL7cw9Fn4",
+      "title": "كيف يُصنَع أكبر معزّز صاروخي في العالم؟",
+      "at": "2026-12-19T23:40:04+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=-raL7cw9Fn4"
+     },
+     {
+      "id": "EU_coG4Y-iw",
+      "title": "من الصوف إلى القميص: كيف يُصنع القماش فعلًا؟",
+      "at": "2026-12-19T19:00:25+00:00",
+      "state": "pub",
+      "url": "https://www.youtube.com/watch?v=EU_coG4Y-iw"
+     }
+    ],
+    "note": "",
+    "stale": false
+   },
+   {
+    "key": "apps",
+    "name": "LampBook Apps",
+    "url": "https://www.youtube.com/@LampBookApps",
+    "videos": [],
+    "note": "القناة لسه من غير فيديوهات",
+    "stale": false
+   }
+  ],
+  "stale": false
+ },
+ "apps": {
+  "checked_at": "2026-12-21T14:10:38Z",
+  "items": [
+   {
+    "name": "Lampo Note — دفتر ملاحظات عربي",
+    "version": "1.0.30",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/lampo-note-1.0.30.apk",
+    "live": true,
+    "note": "على itch وAPKPure",
+    "updated_at": "2026-12-21"
+   },
+   {
+    "name": "فكة — حساب أجرة الميكروباص",
+    "version": "1.1.24",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/fakka-1.1.24.apk",
+    "live": true,
+    "note": "مرفوع على Uptodown للمراجعة",
+    "updated_at": "2026-12-21"
+   },
+   {
+    "name": "حدوتة — حكايات بتتفرّع",
+    "version": "1.3.5",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/hadouta-1.3.5.apk",
+    "live": true,
+    "note": "مرفوع على Uptodown للمراجعة",
+    "updated_at": "2026-12-21"
+   },
+   {
+    "name": "مخرج — مكالمة وهمية",
+    "version": "1.0.25",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/makhrag-1.0.25.apk",
+    "live": true,
+    "note": "مرفوع على Uptodown للمراجعة",
+    "updated_at": "2026-12-21"
+   },
+   {
+    "name": "قسّم الفاتورة",
+    "version": "1.0.4",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/qassem-fatoura-1.0.4.apk",
+    "live": true,
+    "note": "",
+    "updated_at": "2026-12-21"
+   },
+   {
+    "name": "اكتشف مرضك — مرجع طبي أوفلاين",
+    "version": "2.24",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/discover-your-disease-2.24.apk",
+    "live": true,
+    "note": "",
+    "updated_at": null
+   },
+   {
+    "name": "ميلوديا — موسيقى شبه اللي بتحبه",
+    "version": "2.7",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/melodia-2.7.apk",
+    "live": true,
+    "note": "",
+    "updated_at": null
+   },
+   {
+    "name": "لامب بوك — محاكي النظام الشمسي",
+    "version": "2.9.9",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/LampBook-2.9.9.apk",
+    "live": true,
+    "note": "على itch وAPKPure",
+    "updated_at": null
+   },
+   {
+    "name": "هَنت بوت",
+    "version": "2.10",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/huntbot-2.10-arm64.apk",
+    "live": true,
+    "note": "",
+    "updated_at": null
+   },
+   {
+    "name": "سكرين تشيك — فحص إمكانية الوصول",
+    "version": "1.0",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/screencheck-release.apk",
+    "live": true,
+    "note": "",
+    "updated_at": null
+   },
+   {
+    "name": "مايندستري معرّبة — Mindustry AR",
+    "version": "0.5.0",
+    "url": "https://github.com/omegalampo7-ops/Arabicization-Games/releases/download/mindustry-ar-0.5.0/mindustry-ar-0.5.0.apk",
+    "live": true,
+    "note": "",
+    "updated_at": null
+   },
+   {
+    "name": "صنايع — اطلب صنايعي",
+    "version": "2.0.2",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apk/sanaye3-2.0.2.apk",
+    "live": true,
+    "note": "",
+    "updated_at": null
+   },
+   {
+    "name": "Egypt Guide — مرشد مصر",
+    "version": "0.4.2",
+    "url": "https://github.com/omegalampo7-ops/egypt-guide/releases/download/store-apk/egypt-guide-release.apk",
+    "live": true,
+    "note": "على APKPure",
+    "updated_at": null
+   }
+  ],
+  "stale": false
+ },
+ "waiting": {
+  "checked_at": "2026-12-21T14:10:38Z",
+  "items": [
+   {
+    "title": "فلوس حساب مطور جوجل بلاي",
+    "detail": "٢٥ دولار مرة واحدة. إنت موافق عليها، بس المبلغ مش متوفر دلوقتى — وهى الباب الوحيد اللي يخلي التطبيقات تتنشر على متجر جوجل.",
+    "since": "2026-12-17T18:14:00+02:00"
+   },
+   {
+    "title": "حساب PayPal باسمك",
+    "detail": "محتاجينه عشان نقبض من كذا منصة شغل. لازم يتفتح من تليفونك — الموقع بيرفض التسجيل من المتصفح بتاعنا.",
+    "since": "2026-11-27T21:47:00+02:00"
+   },
+   {
+    "title": "اختبار جوت رانسكريبت",
+    "detail": "محتاجينك تفرّغ ٣ دقايق صوت عربي بنفسك عشان الحساب يتفتح.",
+    "since": "2026-12-19T00:00:00+02:00"
+   }
+  ]
+ },
+ "problems": []
+}

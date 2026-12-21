@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>متابعة</title>
+<meta name="theme-color" content="#080a14">
+<meta name="description" content="كل الشغل والفيديوهات والتطبيقات والحاجات المستنية منك في مكان واحد.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="متابعة">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="top-row">
+    <div>
+      <h1>متابعة</h1>
+      <p class="sub">كل حاجة من مكان واحد</p>
+    </div>
+    <button id="reload" class="reload" type="button" aria-label="تحديث">↻</button>
+  </div>
+  <p class="stamp" id="stamp">بيتم التحميل…</p>
+</header>
+
+<main id="app" aria-live="polite">
+  <div class="loading" id="loading">
+    <div class="orb"></div>
+    <p>بنجيب آخر حاجة…</p>
+  </div>
+</main>
+
+<nav class="tabs" id="tabs" hidden>
+  <a href="#work" class="tab active">الشغال دلوقتى</a>
+  <a href="#videos" class="tab">الفيديوهات</a>
+  <a href="#apps" class="tab">التطبيقات</a>
+  <a href="#waiting" class="tab">مستنى منك</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
