@@ -110,10 +110,11 @@
     return t.content.firstElementChild;
   }
 
+  var DATA = null;
   var STATE = { pub: ['منشور', 'pub'], sch: ['مجدول', 'sch'], prv: ['خاص', 'prv'] };
 
-  function sectionHead(title, checkedAt, stale, hideWhen) {
-    var when = hideWhen ? '' : (checkedAt ? 'آخر تحديث ' + rel(checkedAt) : 'لسه ما اتحدّثش');
+  function sectionHead(title, checkedAt, stale, hideWhen, suffix) {
+    var when = hideWhen ? '' : (checkedAt ? 'آخر تحديث ' + rel(checkedAt) + (suffix || '') : 'لسه ما اتحدّثش');
     return '<div class="sec-head"><h2>' + esc(title) + '</h2><span class="when">' + esc(when) + '</span></div>' +
       (stale ? '<div class="warn">المصدر ما ردّش آخر مرة — اللى ظاهر هو آخر حاجة معروفة، وتاريخها تحت.</div>' : '');
   }
@@ -153,7 +154,8 @@
   }
 
   function renderVideos(sec) {
-    var out = sectionHead('الفيديوهات', sec.checked_at, sec.stale);
+    var when = sec.live_at ? sec.live_at : sec.checked_at;
+    var out = sectionHead('الفيديوهات', when, sec.stale, false, sec.live ? ' · من يوتيوب مباشرة' : '');
     (sec.channels || []).forEach(function (ch) {
       out += '<div class="chan"><div class="chan-head"><span>' + esc(ch.name) + '</span>' +
         (ch.url ? '<a href="' + esc(ch.url) + '" target="_blank" rel="noopener">القناة</a>' : '') + '</div>';
@@ -198,7 +200,85 @@
     return '<section id="waiting">' + out + '</section>';
   }
 
-  function render(data) {
+  // ---------- تحديث الفيديوهات مباشرة من يوتيوب (اختيارى، طرف تالت) ----------
+  var LIVE_FEEDS = [
+    { key: 'lampbook', rss: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCy_z3vKMnY2cr0rd94JVSKw' },
+    { key: 'kids', rss: 'https://www.youtube.com/feeds/videos.xml?playlist_id=UUSO1zPJ8b7trqsdvYoeXP7Q' },
+    { key: 'made', rss: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbvjlTnuDkEUvtJr5QkCNrg' },
+    { key: 'apps', rss: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCfN6qEn3szOLFClMD6U1PTA' }
+  ];
+  var LIVE_TTL = 3600000; // مرة كل ساعة بالكتير
+  var LIVE = null;
+
+  function liveCache() {
+    try { return JSON.parse(localStorage.getItem('mutaabaa-live') || 'null'); } catch (e) { return null; }
+  }
+
+  function applyLive(data, cache) {
+    if (!cache || !cache.channels) return data;
+    var copy = JSON.parse(JSON.stringify(data));
+    (copy.videos.channels || []).forEach(function (ch) {
+      var fresh = cache.channels[ch.key];
+      if (!fresh || !fresh.length) return;
+      var sch = (ch.videos || []).filter(function (v) { return v.state === 'sch'; });
+      ch.videos = sch.concat(fresh).slice(0, 10);
+    });
+    copy.videos.live = true;
+    copy.videos.live_at = cache.at;
+
+    // قسم «آخر تحديث» كمان يتحدّث من نفس البيانات الحية
+    var vids = [];
+    (copy.videos.channels || []).forEach(function (ch) {
+      (ch.videos || []).forEach(function (v) {
+        if (v.state !== 'pub') return;
+        vids.push({ kind: 'فيديو جديد', title: v.title, at: v.at, url: v.url, where: ch.name });
+      });
+    });
+    var apps = ((data.updates || {}).items || []).filter(function (u) { return u.kind !== 'فيديو جديد'; });
+    var all = vids.concat(apps).sort(function (a, b) {
+      return new Date(b.at) - new Date(a.at);
+    }).slice(0, 5);
+    if (all.length) {
+      copy.updates = { checked_at: cache.at, items: all };
+    }
+    return copy;
+  }
+
+  function refreshLive(data, rerender) {
+    var cache = liveCache();
+    if (cache && cache.channels) { LIVE = cache; if (rerender) rerender(applyLive(data, cache)); }
+    if (cache && (Date.now() - cache.at) < LIVE_TTL) return;
+    var out = {}, done = 0;
+    LIVE_FEEDS.forEach(function (f) {
+      var u = 'https://api.rss2json.com/v1/api.json?count=12&rss_url=' + encodeURIComponent(f.rss);
+      fetch(u, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j || j.status !== 'ok' || !j.items) return;
+        out[f.key] = j.items.map(function (it) {
+          return {
+            id: (it.link || '').split('v=')[1] || it.guid || '',
+            title: it.title || '',
+            at: it.pubDate ? new Date(it.pubDate.replace(' ', 'T') + 'Z').toISOString() : '',
+            state: 'pub',
+            url: it.link || ''
+          };
+        }).filter(function (v) { return v.title && v.at; });
+      }).catch(function () {}).then(function () {
+        done++;
+        if (done < LIVE_FEEDS.length) return;
+        var keys = Object.keys(out);
+        if (!keys.length) return; // فشل كامل: نسيب data.json زى ما هو
+        var merged = { at: Date.now(), channels: {} };
+        LIVE_FEEDS.forEach(function (f) {
+          merged.channels[f.key] = out[f.key] || ((cache && cache.channels && cache.channels[f.key]) || []);
+        });
+        try { localStorage.setItem('mutaabaa-live', JSON.stringify(merged)); } catch (e) {}
+        LIVE = merged;
+        if (rerender) rerender(applyLive(data, merged));
+      });
+    });
+  }
+
+  function paint(data) {
     var app = document.getElementById('app');
     app.innerHTML =
       renderUpdates(data.updates || {}) +
@@ -206,6 +286,26 @@
       renderVideos(data.videos || {}) +
       renderApps(data.apps || {}) +
       renderWaiting(data.waiting || {});
+    watchTabs();
+  }
+
+  function render(data) {
+    DATA = data;
+    paint(applyLive(data, LIVE));
+    refreshLive(data, function (d) {
+      var v = document.getElementById('videos');
+      if (v) {
+        var t1 = document.createElement('div');
+        t1.innerHTML = renderVideos(d.videos || {});
+        v.replaceWith(t1.firstElementChild);
+      }
+      var u = document.getElementById('updates');
+      if (u && d.updates) {
+        var t2 = document.createElement('div');
+        t2.innerHTML = renderUpdates(d.updates);
+        u.replaceWith(t2.firstElementChild);
+      }
+    });
 
     var stamp = document.getElementById('stamp');
     stamp.textContent = data.built_at
@@ -213,7 +313,6 @@
       : 'البيانات مش محمّلة';
 
     document.getElementById('tabs').hidden = false;
-    watchTabs();
   }
 
   function fail(err) {
