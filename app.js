@@ -299,6 +299,7 @@
         t1.innerHTML = renderVideos(d.videos || {});
         v.replaceWith(t1.firstElementChild);
       }
+      if (d.videos && d.videos.live_at) setStamps(data, d.videos.live_at);
       var u = document.getElementById('updates');
       if (u && d.updates) {
         var t2 = document.createElement('div');
@@ -307,12 +308,22 @@
       }
     });
 
-    var stamp = document.getElementById('stamp');
-    stamp.textContent = data.built_at
-      ? 'آخر تحديث للبيانات ' + rel(data.built_at) + ' · ' + fmtWhen(data.built_at, true)
-      : 'البيانات مش محمّلة';
+    setStamps(data, null);
 
     document.getElementById('tabs').hidden = false;
+  }
+
+
+  function setStamps(data, liveAt) {
+    var stamp = document.getElementById('stamp');
+    if (!stamp) return;
+    var dataWhen = data && data.built_at ? fmtWhen(data.built_at, true) : '';
+    var vids = liveAt
+      ? 'الفيديوهات: من يوتيوب مباشرة · آخر تحديث ' + fmtWhen(liveAt, true)
+      : 'الفيديوهات: آخر محاولة تحديث ' + (dataWhen || '—');
+    var vers = 'الإصدارات والحالة: آخر تحديث ' + (dataWhen || '—');
+    stamp.innerHTML = '<span style="display:block">' + esc(vids) + '</span>' +
+                      '<span style="display:block">' + esc(vers) + '</span>';
   }
 
   function fail(err) {
