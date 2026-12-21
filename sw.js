@@ -1,5 +1,5 @@
 /* متابعة — service worker: التطبيق يفتح من غير إنترنت */
-var CACHE = 'mutaabaa-v4';
+var CACHE = 'mutaabaa-v6';
 var SHELL = [
   './',
   './index.html',
@@ -7,6 +7,8 @@ var SHELL = [
   './app.js',
   './data.json',
   './manifest.webmanifest',
+  './fonts/cairo-arabic.woff2',
+  './fonts/cairo-latin.woff2',
   './icon-192.png',
   './icon-512.png'
 ];
