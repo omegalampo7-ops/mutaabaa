@@ -1,7 +1,7 @@
 :root{
   --bg:#070912;
-  --card:rgba(255,255,255,.045);
-  --card-2:rgba(255,255,255,.07);
+  --card:#0e1220;
+  --card-2:#161b2d;
   --line:rgba(255,255,255,.08);
   --txt:#eef1f7;
   --muted:#9aa3b8;
@@ -32,7 +32,7 @@ body::before{
     #070912;
 }
 .stars{
-  position:fixed;inset:0;z-index:-1;opacity:.5;pointer-events:none;
+  position:fixed;inset:0;z-index:-1;opacity:.32;pointer-events:none;
   background-image:
     radial-gradient(1.4px 1.4px at 20% 30%,#fff,transparent),
     radial-gradient(1.2px 1.2px at 70% 12%,#dfe6ff,transparent),
