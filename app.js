@@ -112,8 +112,8 @@
 
   var STATE = { pub: ['منشور', 'pub'], sch: ['مجدول', 'sch'], prv: ['خاص', 'prv'] };
 
-  function sectionHead(title, checkedAt, stale) {
-    var when = checkedAt ? 'آخر تحديث ' + rel(checkedAt) : 'لسه ما اتحدّثش';
+  function sectionHead(title, checkedAt, stale, hideWhen) {
+    var when = hideWhen ? '' : (checkedAt ? 'آخر تحديث ' + rel(checkedAt) : 'لسه ما اتحدّثش');
     return '<div class="sec-head"><h2>' + esc(title) + '</h2><span class="when">' + esc(when) + '</span></div>' +
       (stale ? '<div class="warn">المصدر ما ردّش آخر مرة — اللى ظاهر هو آخر حاجة معروفة، وتاريخها تحت.</div>' : '');
   }
@@ -125,7 +125,7 @@
   }
 
   function renderWork(sec) {
-    var out = sectionHead('الشغال دلوقتى', sec.checked_at, sec.stale);
+    var out = sectionHead('الشغال دلوقتى', sec.checked_at, sec.stale, true);
     (sec.items || []).forEach(function (it) {
       var meta = [];
       if (it.updated_at) meta.push('آخر تحديث ' + rel(it.updated_at));
@@ -133,7 +133,7 @@
       var inner = '<div class="row-top"><span class="name">' + esc(it.title) + '</span>' +
         (it.url ? '<span class="chev">‹</span>' : '') + '</div>' +
         '<div class="line">' + esc(it.line) + '</div>' +
-        (meta.length ? '<div class="meta">' + meta.map(esc).join(' · ') + '</div>' : '');
+        (meta.length ? '<div class="meta">' + meta.map(function (m) { return '<span class="mi">' + esc(m) + '</span>'; }).join('') + '</div>' : '');
       out += card({ url: it.url, inner: inner });
     });
     if (!(sec.items || []).length) out += '<div class="empty">مفيش حاجة شغالة دلوقتى</div>';
