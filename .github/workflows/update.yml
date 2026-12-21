@@ -1,8 +1,8 @@
 name: تحديث البيانات
 
 on:
-  schedule:
-    - cron: "0 */2 * * *"
+  # مفيش cron: جدولة GitHub Actions بتتأخر أو بتتخطى، فمش بنبني عليها.
+  # التحديث بيحصل وقت النشر (شوف README) أو يدوى من هنا.
   workflow_dispatch:
 
 permissions:
