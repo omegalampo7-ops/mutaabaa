@@ -1,7 +1,52 @@
 {
- "built_at": "2026-12-21T14:21:23Z",
+ "built_at": "2026-12-21T14:25:49Z",
+ "updates": {
+  "checked_at": "2026-12-21T14:25:49Z",
+  "items": [
+   {
+    "kind": "فيديو جديد",
+    "title": "كيف يُصنَع درع حرارى بحجم ملعب تنس يطوى جوه صاروخ؟",
+    "at": "2026-12-21T13:00:26+00:00",
+    "sort": "2026-12-21T13:00:26+00:00",
+    "url": "https://www.youtube.com/watch?v=zTNsEqMrSmQ",
+    "where": "خط الإنتاج"
+   },
+   {
+    "kind": "فيديو جديد",
+    "title": "شهب الربعيات ٢٠٢٧: ذروتها ساعات قليلة فى ليلة ٣–٤ يناير",
+    "at": "2026-12-21T13:00:14+00:00",
+    "sort": "2026-12-21T13:00:14+00:00",
+    "url": "https://www.youtube.com/watch?v=VT4Ps1Uu0ys",
+    "where": "LampBook — قناة الفضاء"
+   },
+   {
+    "kind": "فيديو جديد",
+    "title": "أَغَانِي لَامْبُو الصَّغِير | خَمْسُ أَغَانٍ تَعْلِيمِيَّةٍ لِلْأَطْفَالِ (٥:٥٤)",
+    "at": "2026-12-21T11:31:17+00:00",
+    "sort": "2026-12-21T11:31:17+00:00",
+    "url": "https://www.youtube.com/watch?v=syN8GldhvTk",
+    "where": "لامبو الصغير"
+   },
+   {
+    "kind": "نسخة جديدة",
+    "title": "Lampo Note — دفتر ملاحظات عربي",
+    "at": "2026-12-21",
+    "sort": "2026-12-21T12:00:00+02:00",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/lampo-note-1.0.30.apk",
+    "where": "الإصدار 1.0.30"
+   },
+   {
+    "kind": "نسخة جديدة",
+    "title": "فكة — حساب أجرة الميكروباص",
+    "at": "2026-12-21",
+    "sort": "2026-12-21T12:00:00+02:00",
+    "url": "https://omegalampo7-ops.github.io/lampo-apps/apps/fakka-1.1.24.apk",
+    "where": "الإصدار 1.1.24"
+   }
+  ]
+ },
  "work": {
-  "checked_at": "2026-12-21T14:21:23Z",
+  "checked_at": "2026-12-21T14:25:49Z",
   "items": [
    {
     "title": "قناة LampBook — الفضاء",
@@ -69,7 +114,7 @@
   ]
  },
  "videos": {
-  "checked_at": "2026-12-21T14:21:23Z",
+  "checked_at": "2026-12-21T14:25:49Z",
   "channels": [
    {
     "key": "lampbook",
@@ -229,7 +274,7 @@
   "stale": false
  },
  "apps": {
-  "checked_at": "2026-12-21T14:21:23Z",
+  "checked_at": "2026-12-21T14:25:49Z",
   "items": [
    {
     "name": "Lampo Note — دفتر ملاحظات عربي",
@@ -339,7 +384,7 @@
   "stale": false
  },
  "waiting": {
-  "checked_at": "2026-12-21T14:21:23Z",
+  "checked_at": "2026-12-21T14:25:49Z",
   "items": [
    {
     "title": "فلوس حساب مطور جوجل بلاي",

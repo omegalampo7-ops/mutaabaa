@@ -272,8 +272,32 @@ def main():
                     break
         work_items.append(row)
 
+    # ---- آخر تحديث: آخر ٥ حاجات اتحركت (فيديوهات نزلت + نسخ تطبيقات)
+    updates = []
+    for c in channels_out:
+        for v in c["videos"]:
+            if v["state"] != "pub":
+                continue
+            updates.append({"kind": "فيديو جديد", "title": v["title"], "at": v["at"],
+                            "sort": v["at"], "url": v["url"], "where": c["name"]})
+    for a in apps:
+        if not a.get("updated_at"):
+            continue
+        updates.append({"kind": "نسخة جديدة", "title": a["name"],
+                        "at": a["updated_at"], "sort": a["updated_at"] + "T12:00:00+02:00",
+                        "url": a["url"], "where": "الإصدار " + a.get("version", "")})
+    def _ts(v):
+        try:
+            return datetime.fromisoformat(v.replace("Z", "+00:00")).astimezone(timezone.utc)
+        except Exception:
+            return datetime(1970, 1, 1, tzinfo=timezone.utc)
+
+    updates.sort(key=lambda u: _ts(u["sort"]), reverse=True)
+    updates = updates[:5]
+
     data = {
         "built_at": now,
+        "updates": {"checked_at": now, "items": updates},
         "work": {"checked_at": now, "items": work_items},
         "videos": {"checked_at": videos_checked, "channels": channels_out, "stale": any_stale},
         "apps": {"checked_at": apps_checked, "items": apps, "stale": apps_stale},

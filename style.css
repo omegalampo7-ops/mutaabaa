@@ -101,6 +101,7 @@ a.card:hover{border-color:rgba(245,196,81,.35)}
 .chip.sch{color:#241a00;background:var(--gold)}
 .chip.prv{color:#c9d0e2;background:rgba(255,255,255,.10)}
 .chip.live{color:#0a1f16;background:var(--green)}
+.chip.upd{color:#0a0d18;background:rgba(245,196,81,.85)}
 .chip.down{color:#ffd9d9;background:rgba(255,90,90,.22);border-color:rgba(255,90,90,.35)}
 
 .chan{margin-bottom:16px}
@@ -110,6 +111,7 @@ a.card:hover{border-color:rgba(245,196,81,.35)}
 }
 .chan-head a{color:var(--gold);font-size:11.5px;text-decoration:none;font-weight:600}
 .vid{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.upd-row .name{font-size:14px}
 .vid .t{font-size:14px;font-weight:600;line-height:1.45}
 .vid .when{font-size:11.5px;color:var(--muted);margin-top:5px}
 
@@ -140,7 +142,7 @@ a.card:hover{border-color:rgba(245,196,81,.35)}
   border-top:1px solid var(--line);
 }
 .tab{
-  flex:1;text-align:center;font-size:11px;font-weight:700;color:var(--muted);
+  flex:1;text-align:center;font-size:10.5px;font-weight:700;color:var(--muted);
   text-decoration:none;padding:10px 2px;border-radius:12px;white-space:nowrap;
 }
 .tab.active{color:#0a0d18;background:var(--gold)}

@@ -124,6 +124,18 @@
     return '<' + tag + ' class="card"' + href + '>' + opts.inner + '</' + tag + '>';
   }
 
+  function renderUpdates(sec) {
+    var out = sectionHead('آخر تحديث', sec.checked_at, sec.stale, true);
+    (sec.items || []).forEach(function (u) {
+      var inner = '<div class="row-top"><span class="name">' + esc(u.title) + '</span>' +
+        '<span class="chip upd">' + esc(u.kind) + '</span></div>' +
+        '<div class="meta">' + esc(rel(u.at)) + (u.where ? ' · ' + esc(u.where) : '') + '</div>';
+      out += card({ url: u.url, inner: inner });
+    });
+    if (!(sec.items || []).length) out += '<div class="empty">مفيش جديد النهاردة</div>';
+    return '<section id="updates">' + out + '</section>';
+  }
+
   function renderWork(sec) {
     var out = sectionHead('الشغال دلوقتى', sec.checked_at, sec.stale, true);
     (sec.items || []).forEach(function (it) {
@@ -189,6 +201,7 @@
   function render(data) {
     var app = document.getElementById('app');
     app.innerHTML =
+      renderUpdates(data.updates || {}) +
       renderWork(data.work || {}) +
       renderVideos(data.videos || {}) +
       renderApps(data.apps || {}) +
@@ -237,7 +250,7 @@
     if (tabsWatched) return;
     tabsWatched = true;
     var links = [].slice.call(document.querySelectorAll('.tab'));
-    var secs = ['work', 'videos', 'apps', 'waiting'].map(function (id) { return document.getElementById(id); });
+    var secs = ['updates', 'work', 'videos', 'apps', 'waiting'].map(function (id) { return document.getElementById(id); });
     if (!('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
